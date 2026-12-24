@@ -38,7 +38,7 @@ ProcessPype provides optional extras for additional functionality:
 | `logfire` | logfire >= 4.16 + tracing deps | Pydantic Logfire observability |
 | `otlp` | opentelemetry-exporter-otlp >= 1.20 + tracing deps | OTLP exporter for tracing |
 | `telegram` | telethon >= 1.34 + events deps | Telegram communicator backend |
-| `email` | aiosmtplib >= 3.0 | Email communicator backend |
+| `email` | aiosmtplib >= 3.0 + events deps | Email communicator backend |
 | `aws` | boto3 >= 1.28 | AWS Secrets Manager backend |
 | `full` | events + logfire + telegram + email + aws | All optional dependencies |
 
